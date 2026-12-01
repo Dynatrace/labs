@@ -1,0 +1,6 @@
+{
+ "overviewHtml": "<p>LiteLLM Proxy is an open-source AI gateway. It exposes an OpenAI-compatible API in front of providers such as Azure OpenAI, OpenAI, AWS Bedrock, and Anthropic. LiteLLM has a built-in OpenTelemetry (OTel) exporter that can send traces and metrics directly to the Dynatrace OTLP API. You don&#x27;t need an agent or a Collector.</p><p><strong>What you get</strong></p><ul><li>Trace every request through the gateway, including authentication, pre-call hooks, routing, and the upstream provider call.</li><li>Connect gateway spans to the calling application&#x27;s distributed trace through W3C Trace Context, so the trace runs end to end: application → gateway → LLM…</li><li>Collect GenAI metrics from the gateway: request duration, token usage, cost, time to first token, and time per output token.</li><li>Analyze provider, model, token usage, and cost per request in Dynatrace AI Observability. Dynatrace recognizes the GenAI attributes on LiteLLM spans.</li></ul>",
+ "prereqsHtml": "<ul><li>A Dynatrace SaaS environment.</li><li>LiteLLM Proxy that you run yourself (Docker, Kubernetes, or <span class=\"code\">pip install &#x27;litellm[proxy]&#x27;</span>). This guide was validated with v1.104.3.</li><li>Network access from the LiteLLM host to your Dynatrace OTLP endpoint over HTTPS (port 443).</li></ul>",
+ "setupHtml": "",
+ "files": []
+}
