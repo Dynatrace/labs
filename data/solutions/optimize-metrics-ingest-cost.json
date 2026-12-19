@@ -8,7 +8,7 @@
    "path": "optimize-metrics-ingest-cost.workflow-template.yaml",
    "kind": "Workflow",
    "url": "https://raw.githubusercontent.com/Dynatrace/community-examples/main/workflows/optimize-metrics-ingest-cost/optimize-metrics-ingest-cost.workflow-template.yaml",
-   "size": 573889
+   "size": 580859
   }
  ]
 }
