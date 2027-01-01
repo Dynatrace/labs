@@ -5,18 +5,18 @@
  "getStartedHtml": "<p>You need Dynatrace Cost Allocation configured and permission to view system events.</p><ol><li>Import the dashboard JSON into the Dashboards app</li><li>Choose the dashboard variant and rate card settings you need</li><li>Select a period and explore costs by cost center or product</li></ol>",
  "files": [
   {
-   "name": "DPS Cost Allocation Overview Dashboard extended v3.13.json",
-   "path": "DPS Cost Allocation Overview Dashboard extended v3.13.json",
+   "name": "DPS Cost Allocation Overview Dashboard extended v3.14.json",
+   "path": "DPS Cost Allocation Overview Dashboard extended v3.14.json",
    "kind": "Dashboard",
-   "url": "https://raw.githubusercontent.com/Dynatrace/community-examples/main/dashboards/cost-allocation/DPS%20Cost%20Allocation%20Overview%20Dashboard%20extended%20v3.13.json",
-   "size": 213732
+   "url": "https://raw.githubusercontent.com/Dynatrace/community-examples/main/dashboards/cost-allocation/DPS%20Cost%20Allocation%20Overview%20Dashboard%20extended%20v3.14.json",
+   "size": 215290
   },
   {
-   "name": "DPS Cost Allocation Overview Dashboard v3.13.json",
-   "path": "DPS Cost Allocation Overview Dashboard v3.13.json",
+   "name": "DPS Cost Allocation Overview Dashboard v3.14.json",
+   "path": "DPS Cost Allocation Overview Dashboard v3.14.json",
    "kind": "Dashboard",
-   "url": "https://raw.githubusercontent.com/Dynatrace/community-examples/main/dashboards/cost-allocation/DPS%20Cost%20Allocation%20Overview%20Dashboard%20v3.13.json",
-   "size": 201723
+   "url": "https://raw.githubusercontent.com/Dynatrace/community-examples/main/dashboards/cost-allocation/DPS%20Cost%20Allocation%20Overview%20Dashboard%20v3.14.json",
+   "size": 203281
   },
   {
    "name": "Cost Allocation Extended Setup Notebook v3.10.json",
